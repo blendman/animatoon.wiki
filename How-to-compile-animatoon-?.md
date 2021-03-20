@@ -20,3 +20,4 @@ That's all :)
 * [Developer forum][1]
 * [Issue Tracker](https://github.com/blendman/animatoon/issues/): For the bugs and some to-do list/roadmap.
 
+[1]: https://www.purebasic.fr/english/viewtopic.php?f=27&p=567423&sid=d2ab2ef1b4791efa754739aefafe21c4#p567423/ "Purebasic User Forum"
