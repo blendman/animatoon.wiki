@@ -1,6 +1,10 @@
 # Animatoon Wiki (for Users and Developers)
 
-Welcome to the Animatoon Wiki ! This wiki is for Animatoon **Users** and **developers**. If you're just looking for better help or if you have questions *using* Animatoon, please visit [Purebasic User Forum (english)][1]. A FAQ will be added soon.
+Welcome to the Animatoon Wiki ! 
+
+This wiki is for Animatoon **Users** and **developers**. If you're just looking for better help or if you have questions *using* Animatoon, please visit [Purebasic User Forum (english)][1]. 
+
+A FAQ will be added soon.
 
 
 
